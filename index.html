@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Omar Elbasty — Node.js Backend Developer</title>
+  <meta name="description" content="Omar Abdeldayem Elbasty is a Node.js Backend Developer building scalable REST APIs with Express.js, MongoDB, and SQL.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="grain"></div>
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- Loader -->
+  <div class="loader" id="loader">
+    <div class="loader-inner">
+      <span class="loader-prompt">$ node server.js</span>
+      <span class="loader-caret">_</span>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-bracket">&lt;</span>Omar<span class="brand-accent">.dev</span><span class="brand-bracket">/&gt;</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">about</a></li>
+        <li><a href="#education" class="nav-link">education</a></li>
+        <li><a href="#services" class="nav-link">services</a></li>
+        <li><a href="#skills" class="nav-link">skills</a></li>
+        <li><a href="#projects" class="nav-link">projects</a></li>
+        <li><a href="#contact" class="nav-link">contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Let's talk</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="nav-progress" id="navProgress"></div>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#about">about</a></li>
+      <li><a href="#education">education</a></li>
+      <li><a href="#services">services</a></li>
+      <li><a href="#skills">skills</a></li>
+      <li><a href="#projects">projects</a></li>
+      <li><a href="#contact">contact</a></li>
+    </ul>
+  </div>
+
+  <main id="home">
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+        <div class="hero-grid"></div>
+        <canvas id="particleCanvas"></canvas>
+      </div>
+
+      <div class="hero-inner container">
+        <div class="hero-copy">
+          <div class="eyebrow reveal">
+            <span class="status-dot"></span>
+            Open to backend developer opportunities
+          </div>
+          <h1 class="hero-title reveal">
+            Omar Elbasty builds
+            <span class="hero-title-line">
+              <span class="typing" id="typingTarget"></span><span class="type-caret">|</span>
+            </span>
+            that don't fall over.
+          </h1>
+          <p class="hero-sub reveal">
+            Node.js Backend Developer specializing in RESTful APIs, MVC architecture, and SOLID
+            principles — built with Express.js, MongoDB, and SQL, and tested end to end with Postman.
+          </p>
+          <div class="hero-actions reveal">
+            <a href="#" class="btn btn-primary ripple" onclick="return false;">
+              <span>Download CV</span>
+            </a>
+            <a href="#contact" class="btn btn-ghost ripple">
+              <span>Contact Me</span>
+            </a>
+          </div>
+          <div class="hero-trust reveal">
+            <span>Clean MVC Architecture</span>
+            <span class="dot-sep">•</span>
+            <span>SOLID Principles</span>
+            <span class="dot-sep">•</span>
+            <span>Production-Ready APIs</span>
+          </div>
+          <div class="hero-social reveal" id="heroSocial" aria-label="Social media links"></div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="server-card">
+            <div class="server-card-head">
+              <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+              <span class="server-card-title">api-gateway — live</span>
+            </div>
+            <div class="server-rack" id="serverRack"></div>
+            <div class="server-log" id="serverLog"></div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll down">
+        <span class="scroll-cue-line"></span>
+        scroll
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">01 · About</span>
+          <h2 class="section-title">Backend is a discipline, not a decoration.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="about-lede">
+              I'm Omar — a Node.js Backend Developer who cares more about what happens when a request
+              fails than when it succeeds. I design RESTful systems assuming things will break, focusing on
+              writing clean, predictable code that behaves explicitly under load.
+            </p>
+            <p>
+              With practical experience building scalable backend architectures, I translate business logic
+              into structured server-side components using JavaScript, Node.js, and Express.js. My work centers on
+              unifying structural patterns like MVC and SOLID principles with data integrity across both MongoDB
+              and SQL relational systems.
+            </p>
+            <p>
+              My philosophy is simple: boring, well-tested infrastructure beats clever code every
+              time. I write for the engineer who inherits the system tomorrow — utilizing clear API contracts,
+              strict validation, thorough Postman verification, and meaningful database modeling.
+            </p>
+            <div class="about-highlights" id="aboutHighlights"></div>
+          </div>
+
+          <div class="about-stats reveal" id="aboutStats"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section class="section section-alt" id="education">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">02 · Education</span>
+          <h2 class="section-title">Where the fundamentals were built.</h2>
+        </div>
+        <div class="education-timeline" id="educationTimeline"></div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">03 · Services</span>
+          <h2 class="section-title">What I take on for teams.</h2>
+        </div>
+        <div class="services-grid" id="servicesGrid"></div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">04 · Skills</span>
+          <h2 class="section-title">Tools I reach for by default.</h2>
+          <p class="section-desc">Not everything I've touched — just what earns a permanent place in production.</p>
+        </div>
+        <div class="skills-categories" id="skillsCategories"></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">05 · Projects</span>
+          <h2 class="section-title">Systems built to be forgotten in the best way.</h2>
+          <p class="section-desc">The best backend is invisible. Here's what runs underneath.</p>
+        </div>
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-eyebrow">06 · Contact</span>
+          <h2 class="section-title">Have a system that needs to hold up?</h2>
+          <p class="section-desc">Open to backend contracts, API developments, and full-time roles.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal" id="contactInfo"></div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="fname">Name</label>
+                <input type="text" id="fname" name="name" placeholder="Ada Lovelace" required>
+                <span class="field-error" data-for="fname"></span>
+              </div>
+              <div class="field">
+                <label for="femail">Email</label>
+                <input type="email" id="femail" name="email" placeholder="ada@company.com" required>
+                <span class="field-error" data-for="femail"></span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="fsubject">Subject</label>
+              <input type="text" id="fsubject" name="subject" placeholder="API architecture review" required>
+              <span class="field-error" data-for="fsubject"></span>
+            </div>
+            <div class="field">
+              <label for="fmessage">Message</label>
+              <textarea id="fmessage" name="message" rows="5" placeholder="Tell me about the system..." required></textarea>
+              <span class="field-error" data-for="fmessage"></span>
+            </div>
+            <button type="submit" class="btn btn-primary ripple form-submit">
+              <span id="submitLabel">Send message</span>
+            </button>
+            <div class="form-success" id="formSuccess">Message sent — I'll reply within 24 hours.</div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#home" class="brand"><span class="brand-bracket">&lt;</span>Omar<span class="brand-accent">.dev</span><span class="brand-bracket">/&gt;</span></a>
+        <p>Backend systems that hold up under real traffic.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="footer-social" id="footerSocial"></div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Omar Elbasty. All rights reserved.</span>
+      <span>Built with HTML, CSS &amp; vanilla JS — no frameworks.</span>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Scroll to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
